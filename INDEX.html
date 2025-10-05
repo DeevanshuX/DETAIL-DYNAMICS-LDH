@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Detail Dynamics — Premium car detailing. Hand washes, interior detailing, protection & monthly packages. Book quickly via WhatsApp." />
+  <meta name="theme-color" content="#0a0f2c" />
+  <title>Detail Dynamics — Premium Car Detailing</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    /* =========================
+       CONFIG - NEW LUXURY DEEP BLUE + METALLIC SILVER THEME
+       ========================= */
+    :root{
+      --phone-display: "+91 8370000807";
+      --wa-link: "918370000807";
+      --ig-handle: "detail_dynamics_ldh";
+
+      --bg-1: #0a0f2c;
+      --bg-2: #14193d;
+      --accent: #1e3a8a;
+      --accent-2: #c0c0c0;
+      --card: rgba(255,255,255,0.04);
+      --glass: rgba(255,255,255,0.05);
+      --muted: rgba(255,255,255,0.65);
+      --glass-blur: 6px;
+      --radius: 14px;
+      --max-width: 1100px;
+      --shadow: 0 8px 30px rgba(0,0,0,0.6);
+      --text-color-dark: #333333;
+      --primary-green: #25d366;
+      /* EDITED: New highlight color for contact info */
+      --highlight-white: #ffffff; 
+    }
+
+    /* Basic reset */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #fff;
+      background: linear-gradient(160deg, var(--bg-1) 0%, #000000 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      overflow-y:scroll;
+      transition: background-color 0.3s ease; 
+    }
+
+    /* Container */
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* Header */
+    header{
+      position:sticky;top:0;z-index:60;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.08));
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:var(--max-width);margin:0 auto;padding:14px}
+    .brand{display:flex;align-items:center;gap:12px;font-family:Poppins, sans-serif;font-weight:700;letter-spacing:0.6px}
+    /* --- REMOVED LOGO IMAGE STYLING ---
+    .brand .logo-mark{
+        width: 50px; 
+        height: 50px;
+        border-radius: 0; 
+        background: none;
+        display:inline-grid;
+        place-items:center;
+        overflow: hidden;
+        box-shadow: none;
+    }
+    */
+    .brand .text-color-primary {
+        color: #fff; /* Ensure text remains bright */
+    }
+    .brand .text-color-secondary {
+        color: #c0c0c0; /* Accent 2 for muted text */
+    }
+
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;padding:6px 8px;border-radius:8px}
+    nav a:focus, nav a:hover{color:#fff;outline:none}
+    nav a.active{color:#fff;border-bottom:2px solid rgba(255,255,255,0.06);padding-bottom:4px}
+
+    .header-actions{display:flex;gap:10px;align-items:center}
+    .icon-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.08);cursor:pointer;text-decoration:none;color:var(--muted);font-weight:600}
+    .icon-btn svg{width:18px;height:18px;opacity:0.95}
+
+    /* CUSTOM WHATSAPP ICON (Book in WhatsApp) */
+    .icon-btn i.fa-whatsapp {
+        font-size: 20px; 
+        color: var(--primary-green);
+        position: relative;
+    }
+    .icon-btn i.fa-book {
+        font-size: 14px;
+        color: white; 
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+        margin-top: -1px; 
+    }
+    .whatsapp-icon-stack {
+        position: relative;
+        width: 24px; 
+        height: 24px;
+        display: inline-block;
+        background: rgba(255,255,255,0.08);
+        border-radius: 6px;
+        flex-shrink: 0;
+    }
+
+
+    /* CTA Primary Button Styles */
+    .cta-primary, .book-small, .btn-primary {
+      background:linear-gradient(90deg,var(--accent),#3c5bb5);
+      color:#fff;
+      padding:10px 14px; 
+      border-radius:12px;
+      font-weight:700;
+      box-shadow:0 0 10px rgba(30,58,138,0.5);
+      border:none;
+      transition: all .2s ease;
+      cursor: pointer; 
+      text-decoration: none; 
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .cta-primary:hover, .book-small:hover, .btn-primary:hover{
+      background:linear-gradient(90deg,var(--accent-2),#d0d0d0);
+      color: #111;
+      box-shadow:0 0 15px rgba(192,192,192,0.8);
+    }
+    .cta-primary:active, .book-small:active, .btn-primary:active{
+        transform:translateY(1px);
+    }
+    
+    .book-small{
+        padding:8px 12px; 
+        border-radius:10px;
+        font-weight:600;
+        box-shadow:0 0 8px rgba(30,58,138,0.4);
+        min-width: 100px;
+        margin-left: auto;
+    }
+    
+    .mobile-toggle{display:none;background:transparent;border:0;color:var(--muted);cursor:pointer}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;padding:46px 0;align-items:center;position:relative;overflow:hidden}
+    .hero-grid{display:grid;gap:18px}
+    .hero-left{max-width:760px}
+    h1{
+      font-family:Poppins, sans-serif;
+      font-weight:700;
+      font-size:clamp(28px,5vw,48px);
+      margin:0 0 10px;
+      line-height:1.02;
+      color:#fff;
+      text-shadow: 0 0 8px rgba(192,192,192,0.3);
+    }
+    .tag{font-size:18px;color:var(--muted);margin-bottom:18px}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-decor{
+      position:absolute;right:-10%;top:-10%;width:60%;height:160%;
+      background:radial-gradient(circle at 20% 20%, rgba(255,255,255,0.02), transparent 20%),
+                 linear-gradient(120deg, rgba(30,58,138,0.08), rgba(192,192,192,0.04));
+      transform-origin:center;pointer-events:none;filter:blur(30px);opacity:0.8;
+    }
+
+    /* Packages preview grid */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+    .card{
+      background:linear-gradient(180deg, var(--bg-2), var(--bg-1));
+      padding:18px;
+      border-radius:14px;
+      border:1px solid rgba(192,192,192,0.15);
+      box-shadow:0 8px 20px rgba(0,0,0,0.7);
+      transition:all .28s ease;
+      display:flex; 
+      flex-direction:column;
+    }
+    .card h4{margin:0 0 8px;font-family:Poppins}
+    .card .time{color:var(--muted);font-size:13px;margin-bottom:10px}
+    .card ul{margin:6px 0 12px;padding-left:18px;color:var(--muted);font-size:14px;flex-grow:1;} 
+    .price-row{
+      display:flex;
+      gap:8px;
+      align-items:center;
+      flex-wrap:wrap;
+      justify-content:flex-start;
+      margin-top: auto; 
+    }
+    /* EDITED: Styling for price-chip to look like the primary CTA button */
+    .price-chip{
+      background:linear-gradient(90deg,var(--accent),#3c5bb5); /* Primary CTA Gradient */
+      color:#fff;
+      padding:10px 14px; 
+      border-radius:12px;
+      font-weight:700;
+      box-shadow:0 0 10px rgba(30,58,138,0.5);
+      border:none;
+      transition: all .2s ease;
+      cursor: pointer; 
+      text-decoration: none; 
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    
+    .price-chip:hover {
+        background:linear-gradient(90deg,var(--accent-2),#d0d0d0);
+        color: #111;
+        box-shadow:0 0 15px rgba(192,192,192,0.8);
+    }
+    .price-chip:active {
+        transform:translateY(1px);
+    }
+
+    /* ADD-ONS SECTION - FIXED LAYOUT (Used in both Hero and Services sections) */
+    .addons-grid{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+        gap: 12px;
+        margin-top: 18px;
+        padding-top: 8px;
+        border-top: 1px dashed rgba(255,255,255,0.08);
+        padding-bottom: 12px; 
+    }
+    .addon-card-item {
+        background: linear-gradient(90deg, rgba(30,58,138,0.3), rgba(192,192,192,0.1));
+        padding: 10px 14px; 
+        border-radius: 10px;
+        border: 1px solid var(--accent); 
+        color: var(--accent-2); 
+        font-weight: 600;
+        font-size: 13px; 
+        transition: all .2s ease;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        min-height: 40px; 
+    }
+    .addon-card-item:hover {
+        transform: translateY(-2px);
+        border-color: var(--accent-2);
+        box-shadow: 0 0 15px rgba(192,192,192,0.3);
+    }
+    .addon-price-tag {
+        font-weight: 700;
+        color: #fff;
+        background: var(--accent);
+        padding: 4px 7px; 
+        border-radius: 6px;
+        font-size: 0.85em; 
+        margin-left: 8px; 
+        flex-shrink: 0;
+    }
+
+
+    /* Services detailed (services section) */
+    section.services{padding:34px 0}
+    .service-grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .service-card{
+      padding:18px;
+      background:linear-gradient(180deg, var(--bg-2), transparent);
+      border-radius:12px;
+      border:1px solid rgba(192,192,192,0.1);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      display: flex;
+      flex-direction: column;
+    }
+    .service-card ul { flex-grow: 1; margin-bottom: 20px; }
+
+    .price-pair{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      flex-wrap:wrap;
+      margin-top: auto;
+    }
+    
+    .service-card .price-chip {
+        padding: 6px 9px;
+        font-size: 0.9em;
+    }
+
+    /* Themed link for monthly packages */
+    .btn-primary.monthly-book {
+        width: 100%; 
+        text-align: center;
+        margin-top: auto; 
+    }
+    /* EDITED: Monthly details to flow better without a central button */
+    .monthly-detail a {
+        display: inline-block;
+        margin-top: 4px;
+        margin-right: 8px;
+    }
+    .monthly-detail .small {
+        margin-bottom: 8px;
+        display: block;
+    }
+    /* EDITED: Added style for the new service area notice */
+    .service-area-notice {
+        font-family: Poppins, sans-serif;
+        font-weight: 700;
+        color: #ffcc00; /* Bright, noticeable color */
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        margin-bottom: 18px;
+        text-align: center;
+        text-shadow: 0 0 5px rgba(255,204,0,0.5);
+    }
+
+
+    /* =========================
+       FAQ DISPLAY
+       ========================= */
+    .accordion{background:var(--glass);border-radius:10px;padding:10px;border:1px solid rgba(255,255,255,0.08)}
+    .acc-item{
+        border-bottom:1px solid rgba(255,255,255,0.05);
+        padding-bottom: 10px; 
+        margin-bottom: 10px;
+    }
+    .acc-item:last-child{border-bottom:0; padding-bottom: 0; margin-bottom: 0;}
+    
+    .acc-button{
+      width:100%;text-align:left;padding:0;background:transparent;border:none;
+      color:var(--accent-2);
+      font-weight:600;cursor:default; 
+      display:block; 
+      margin-bottom: 4px;
+    }
+    .acc-button span {
+        display: none; 
+    }
+    
+    .acc-panel{
+        max-height: none !important; 
+        overflow: visible;
+        padding: 0 0 0 14px; 
+        color: var(--muted);
+        transition: none; 
+    }
+    .acc-panel p {
+        margin: 0;
+        font-size: 14px;
+        border-left: 2px solid var(--accent); 
+        padding-left: 10px;
+    }
+
+
+    /* =========================
+       CONTACT FORM FIXES & STYLING
+       ========================= */
+    form input, form select, form textarea{
+      background: rgba(255,255,255,0.08); 
+      border: 1px solid rgba(192,192,192,0.2); 
+      padding: 10px 12px; 
+      border-radius: 8px; 
+      color: #fff; 
+      outline: none;
+      width: 100%; 
+    }
+    /* FIX: Ensure selected text in dropdowns is clearly visible against the dark theme */
+    form select, form select option, form input[type="text"]:not(:focus), form input[type="tel"]:not(:focus) {
+        color: #fff; 
+    }
+    
+    form input:focus, form select:focus, form textarea:focus{
+      border-color: var(--accent-2);
+      box-shadow: 0 0 0 2px rgba(192,192,192,0.3); 
+      background: rgba(255,255,255,0.12);
+      color: #fff; 
+    }
+    form input::placeholder, form textarea::placeholder{
+      color: rgba(255,255,255,0.45); 
+    }
+    .form-row{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+    
+    /* Map Tile Styling */
+    .map-container {
+        display: block;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid rgba(192,192,192,0.2);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+        min-height: 250px; 
+        text-decoration: none; 
+        cursor: pointer;
+        position: relative;
+        padding-bottom: 42.5%; 
+        height: 0;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .map-container:hover {
+        border-color: var(--accent);
+        box-shadow: 0 8px 30px rgba(30,58,138,0.8);
+    }
+    .map-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+
+    /* Responsive */
+    @media (min-width:900px){
+      .hero{grid-template-columns:1fr}
+      .hero-grid{grid-template-columns:1fr}
+      .mobile-toggle{display:none}
+      .grid-2 { grid-template-columns: 1fr 1fr; gap: 30px; } /* Added grid-2 style for contact/about section */
+    }
+    @media (max-width:899px){
+      nav ul{display:none}
+      .mobile-toggle{display:inline-block}
+      .hero{padding:26px 0}
+      .form-row{grid-template-columns:1fr}
+      .addons-grid {
+          grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); 
+      }
+      .cards {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+      .nav-inner { 
+        padding: 10px 18px;
+      }
+      .brand { 
+        font-size: 0.9em;
+      }
+      .map-container {
+        padding-bottom: 60%; 
+      }
+    }
+    @media (max-width:480px){
+        .addons-grid {
+            grid-template-columns: 1fr; 
+        }
+        .cards {
+            grid-template-columns: 1fr;
+        }
+        .price-row {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .addon-card-item {
+            font-size: 13px; 
+            padding: 8px 12px;
+        }
+        .addon-price-tag {
+            font-size: 0.8em;
+            padding: 3px 6px;
+        }
+    }
+
+
+    /* Small helpers */
+    .muted{color:var(--muted)}
+    .small{font-size:13px;color:var(--muted)}
+    .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    .center{display:flex;justify-content:center;align-items:center}
+  </style>
+</head>
+<body>
+  <a id="whatsappLauncher" style="display: none;" target="_blank" rel="noopener noreferrer"></a>
+  
+  <header role="banner" aria-label="Main header">
+    <div class="nav-inner">
+      <div class="brand" aria-hidden="false">
+        <div>
+          <div style="font-size:14px;color:var(--muted)" class="text-color-secondary">Detail</div>
+          <div style="font-size:16px;line-height:1;font-family:Poppins" class="text-color-primary">Dynamics</div>
+        </div>
+      </div>
+
+      <nav role="navigation" aria-label="Primary navigation">
+        <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+        <ul id="mainNav">
+          <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+          <li><a href="#services" class="nav-link" data-target="services">Packages</a></li>
+          <li><a href="#about" class="nav-link" data-target="about">About</a></li>
+          <li><a href="#faq" class="nav-link" data-target="faq">FAQ</a></li>
+          <li><a href="#contact" class="nav-link" data-target="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="https://instagram.com/detail_dynamics_ldh" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram @detail_dynamics_ldh">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="visually-hidden">Instagram</span>
+        </a>
+        
+        <a class="icon-btn" href="https://wa.me/918370000807?text=Hi%20Detail%20Dynamics%20--%20I%20would%20like%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp">
+            <span class="whatsapp-icon-stack">
+                <i class="fab fa-whatsapp" style="font-size: 20px; color: var(--primary-green); position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);"></i>
+                <i class="fas fa-book" style="font-size: 14px; color: white; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10; margin-top: -1px;"></i>
+            </span>
+            Book
+        </a>
+
+        <a href="#contact" class="cta-primary" aria-label="Book Now" style="display:none">Book Now</a>
+      </div>
+    </div>
+
+    <div id="mobileMenu" style="display:none;padding:12px 24px;">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#services" class="mobile-link">Packages</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section id="home" class="hero" tabindex="-1" aria-label="Home section">
+      <div class="wrap hero-grid" style="position:relative">
+        <div class="hero-left">
+          <h1 style="color:#fff">Premium Car Detailing — Precision & Luxury</h1>
+          <p class="tag">From express hand washes to full interior & exterior detailing. Premium finishes with professional care.</p>
+
+          <div class="service-area-notice">
+            Services only Available in Punjab
+          </div>
+          <div class="hero-ctas">
+            <a href="#services" class="cta-primary" role="button">View Packages</a>
+            <a href="#services" class="icon-btn" role="button">View Details</a>
+          </div>
+
+          <div class="features" aria-hidden="false" style="margin-top:22px">
+            <div class="feature-card" role="article">
+              <h3>Precision Hand Wash</h3>
+              <p>Soft foam, wheel cleaning, rim decontamination — finish that shines.</p>
+            </div>
+            <div class="feature-card">
+              <h3>Interior Detailing</h3>
+              <p>Vacuuming, dusting, polish, seat conditioning and carpet shampooing.</p>
+            </div>
+            <div class="feature-card">
+              <h3>Protection & Polish</h3>
+              <p>Paint protection sealant, buff & polish, and optional ceramic coatings.</p>
+            </div>
+          </div>
+
+          <div class="cards" style="margin-top:22px">
+            <article class="card" aria-labelledby="stdTitle">
+              <h4 id="stdTitle">Standard</h4>
+              <div class="time small">Time: 1 hr – 1.5 hrs</div>
+              <ul>
+                <li>Hand Wash Exterior</li>
+                <li>Vacuum & dust interior</li>
+                <li>Clean windows</li>
+                <li>Clean tires and rims</li>
+              </ul>
+              <div class="price-row">
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Standard%20Package%20for%20a%20Sedan." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹1499 <span class="small">Sedans</span></a>
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Standard%20Package%20for%20an%20SUV." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹1899 <span class="small">SUVs</span></a>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="premTitle">
+              <h4 id="premTitle">Premium</h4>
+              <div class="time small">Time: 2 hrs – 3 hrs</div>
+              <ul>
+                <li>Everything on Standard Package</li>
+                <li>Interior polish</li>
+                <li>Seats conditioner & polish</li>
+                <li>Wash floor mats</li>
+              </ul>
+              <div class="price-row">
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Premium%20Package%20for%20a%20Sedan." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹2999 <span class="small">Sedans</span></a>
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Premium%20Package%20for%20an%20SUV." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹3499 <span class="small">SUVs</span></a>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="ultTitle">
+              <h4 id="ultTitle">Ultimate</h4>
+              <div class="time small">Time: 6 hrs – 8 hrs</div>
+              <ul>
+                <li>Everything on Premium Package</li>
+                <li>Clean engine compartment</li>
+                <li>Interior & Exterior Detailing</li>
+                <li>Exterior compound & polish</li>
+                <li>Carpet shampooing</li>
+                <li>Leather conditioning and treatment</li>
+              </ul>
+              <div class="price-row">
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Ultimate%20Package%20for%20a%20Sedan." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹8499 <span class="small">Sedans</span></a>
+                <a 
+                  href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Ultimate%20Package%20for%20an%20SUV." 
+                  class="price-chip"
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  role="button"
+                >₹9499 <span class="small">SUVs</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div style="margin-top:20px">
+            <div class="small" style="margin-bottom:8px; color:var(--accent-2)">Extra Services (Add-ons)</div>
+            <div class="addons-grid" role="list">
+              <div class="addon-card-item" role="listitem">Engine compartment clean<span class="addon-price-tag">₹299</span></div>
+              <div class="addon-card-item" role="listitem">Remove watermark from rims<span class="addon-price-tag">₹499</span></div>
+              <div class="addon-card-item" role="listitem">Hand waxing<span class="addon-price-tag">₹499</span></div>
+              <div class="addon-card-item" role="listitem">Paint Protection Sealant<span class="addon-price-tag">₹699</span></div>
+              <div class="addon-card-item" role="listitem">Interior Roof Clean<span class="addon-price-tag">₹999</span></div>
+              <div class="addon-card-item" role="listitem">Clay Treatment<span class="addon-price-tag">₹1499</span></div>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="hero-decor" aria-hidden="true"></div>
+
+        <div style="margin-top:22px">
+          <div class="testimonial" id="testimonial">"Exceptional attention to detail — my car looks brand new!" — Raj P.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services wrap" aria-labelledby="servicesTitle" tabindex="-1">
+      <h2 id="servicesTitle" class="section-title">Packages & Add-ons</h2>
+
+      <div class="service-grid grid-2">
+        <article class="service-card" aria-labelledby="stdHead">
+          <h3 id="stdHead">Standard</h3>
+          <div class="time small">Time: 1 hr – 1.5 hrs</div>
+          <ul>
+            <li>Hand Wash Exterior</li>
+            <li>Vacuum & dust interior</li>
+            <li>Clean windows</li>
+            <li>Clean tires and rims</li>
+          </ul>
+          <div class="price-pair">
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Standard%20Package%20for%20a%20Sedan." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹1499 <span class="small">Sedans</span></a>
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Standard%20Package%20for%20an%20SUV." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹1899 <span class="small">SUVs</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="premHead">
+          <h3 id="premHead">Premium</h3>
+          <div class="time small">Time: 2 hrs – 3 hrs</div>
+          <ul>
+            <li>Everything on Standard Package</li>
+            <li>Interior polish</li>
+            <li>Seats conditioner & polish</li>
+            <li>Wash floor mats</li>
+          </ul>
+          <div class="price-pair">
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Premium%20Package%20for%20a%20Sedan." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹2999 <span class="small">Sedans</span></a>
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Premium%20Package%20for%20an%20SUV." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹3499 <span class="small">SUVs</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="ultHead">
+          <h3 id="ultHead">Ultimate</h3>
+          <div class="time small">Time: 6 hrs – 8 hrs</div>
+          <ul>
+            <li>Everything on Premium</li>
+            <li>Clean engine compartment</li>
+            <li>Interior & Exterior Detailing</li>
+            <li>Exterior Compound & polish</li>
+            <li>Carpet shampooing</li>
+            <li>Leather conditioning and treatment</li>
+          </ul>
+          <div class="price-pair">
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Ultimate%20Package%20for%20a%20Sedan." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹8499 <span class="small">Sedans</span></a>
+            <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20would%20like%20to%20book%20the%20Ultimate%20Package%20for%20an%20SUV." 
+              class="price-chip"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+            >₹9499 <span class="small">SUVs</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="monthlyHead">
+          <h3 id="monthlyHead">Monthly Packages</h3>
+          <div class="monthly-detail">
+             <div class="small">Standard Monthly: ₹5999 (Sedans) / *₹7299 (SUVs)* — 3 weeks Standard + 1 week Premium</div>
+             
+             <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20am%20interested%20in%20the%20Standard%20Monthly%20Package%20for%20an%20SUV." 
+              class="price-chip" 
+              style="padding: 6px 9px; font-size: 0.8em;"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+             >Book Standard (SUV)</a>
+          </div>
+          <div style="height:12px"></div>
+          <div class="monthly-detail">
+             <div class="small">Premium Monthly: ₹7499 (Sedans) / *₹8899 (SUVs)* — 2 weeks Standard + 2 weeks Premium</div>
+             
+             <a 
+              href="https://wa.me/918370000807?text=Hello%20Detail%20Dynamics%2C%20I%20am%20interested%20in%20the%20Premium%20Monthly%20Package%20for%20an%20SUV." 
+              class="price-chip" 
+              style="padding: 6px 9px; font-size: 0.8em;"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              role="button"
+             >Book Premium (SUV)</a>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="addonsHead">
+          <h3 id="addonsHead">Add-ons (detailed)</h3>
+          
+          <div class="addons-grid">
+            <div class="addon-card-item">Engine compartment clean<span class="addon-price-tag">₹299</span></div>
+            <div class="addon-card-item">Remove watermark from rims<span class="addon-price-tag">₹499</span></div>
+            <div class="addon-card-item">Hand waxing<span class="addon-price-tag">₹499</span></div>
+            <div class="addon-card-item">Paint Protection Sealant<span class="addon-price-tag">₹699</span></div>
+            <div class="addon-card-item">Interior Roof Clean<span class="addon-price-tag">₹999</span></div>
+            <div class="addon-card-item">Clay Treatment<span class="addon-price-tag">₹1499</span></div>
+            <div class="addon-card-item">Seats shampoo & condition<span class="addon-price-tag">₹1499–₹1999</span></div>
+            <div class="addon-card-item">Buff & Polish<span class="addon-price-tag">₹2999</span></div>
+            <div class="addon-card-item">Ceramic Coating<span class="addon-price-tag">₹12,999+</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="small" style="margin-top:14px">Tip: Click the *price chips* to open WhatsApp with your chosen package and vehicle prefilled for fast booking.</p>
+    </section>
+
+    <section id="about" class="wrap" aria-labelledby="aboutTitle" tabindex="-1">
+      <h2 id="aboutTitle" class="section-title">About Detail Dynamics</h2>
+      <div class="grid-2">
+        <div>
+          <p class="muted">Detail Dynamics is a premium car detailing brand dedicated to bringing professional-level care to every vehicle. We combine careful hand techniques, premium products, and rigorous quality checks to deliver lasting shine and protection. Our services are designed for convenience — book via WhatsApp and we'll confirm your slot quickly.</p>
+          <div style="height:14px"></div>
+          <div class="grid-2">
+            <div class="feature-card"><h3>Quality</h3><p class="small">Top-grade products and trained technicians.</p></div>
+            <div class="feature-card"><h3>Trust</h3><p class="small">Transparent pricing and careful handling.</p></div>
+            <div class="feature-card"><h3>Convenience</h3><p class="small">Quick WhatsApp booking and prompt confirmations.</p></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="small" style="color:var(--accent-2)">Our Team (short)</h3>
+          <ul class="small muted">
+            <li>Founder & Lead Detailer — Head Technician</li>
+            <li>Interior Specialist — Seat & Upholstery</li>
+            <li>Paint & Protection Specialist — Ceramic & Sealants</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap" aria-labelledby="faqTitle" tabindex="-1">
+      <h2 id="faqTitle" class="section-title">Frequently Asked Questions</h2>
+      <div class="accordion" id="faqAcc">
+        <div class="acc-item">
+          <div class="acc-button">How long does each service take?</div>
+          <div class="acc-panel"><p class="small muted">Standard: 1–1.5 hrs; Premium: 2–3 hrs; Ultimate: 6–8 hrs. Times depend on vehicle condition.</p></div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-button">Do you provide on-site services?</div>
+          <div class="acc-panel"><p class="small muted">We offer both on-site and at-workshop services depending on package and availability. Confirm details via WhatsApp.</p></div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-button">What payment methods do you accept?</div>
+          <div class="acc-panel"><p class="small muted">We accept cash and digital payments. Final confirmation message will include payment options.</p></div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-button">Do you use ceramic coating?</div>
+          <div class="acc-panel"><p class="small muted">Yes — Ceramic Coating is an add-on starting from ₹12,999 depending on vehicle size and spec.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap" aria-labelledby="contactTitle" tabindex="-1">
+      <h2 id="contactTitle" class="section-title">Contact & Book</h2>
+
+      <div class="grid-2">
+        <div>
+          <p class="small muted">Phone: <strong style="color:var(--highlight-white)">+91 8370000807</strong></p>
+          <p class="small">WhatsApp: <strong style="color:var(--highlight-white)">+91 8370000807</strong></p>
+          <p class="small">Instagram: <strong style="color:var(--accent-2)">@detail_dynamics_ldh</strong></p>
+
+          <div style="height:10px"></div>
+
+          <p class="small">To book a service, please click on one of the direct WhatsApp links below, or use the price chips on the Packages section above.</p>
+          
+          <div style="height:12px"></div>
+          <div class="service-area-notice">
+            Services only Available in Punjab
+          </div>
+          <div style="height:12px"></div>
+
+          <div class="small" style="color:var(--accent-2)">Direct Links</div>
+          <div style="display:flex;gap:10px;margin-top:8px" class="socials">
+            <a class="icon-btn" href="https://wa.me/918370000807?text=Hi%20Detail%20Dynamics%20--%20I%20would%20like%20to%20book%20a%20service." aria-label="Open WhatsApp with prefilled message" id="whLink" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a9.5 9.5 0 1 1-17.425-6.338L3 3l2.162 1.1A9.5 9.5 0 0 1 21 11.5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              WhatsApp
+            </a>
+            <a class="icon-btn" href="https://instagram.com/detail_dynamics_ldh" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram @detail_dynamics_ldh">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Instagram
+            </a>
+          </div>
+
+          <div style="height:18px"></div>
+          
+          <p class="small muted">Address: Shop 63, Dana Mandi Rd, near jalandhar byepass, Thapar Nagar, Ludhiana, Punjab 141008. <a href="https://www.google.com/maps/search/?api=1&query=Detail+Dynamics+Ludhiana" target="_blank" rel="noopener noreferrer" class="small muted">View on Google Maps</a></p>
+
+          <a class="map-container" href="https://www.google.com/maps/search/?api=1&query=Detail+Dynamics+Ludhiana" target="_blank" rel="noopener noreferrer" aria-label="View Shop 63, Dana Mandi Rd, Ludhiana on Google Maps">
+            <h3 class="visually-hidden">Location Map</h3>
+            <iframe 
+                src="https://maps.google.com/maps?q=Shop%2063,%20Dana%20Mandi%20Rd,%20near%20jalandhar%20byepass,%20Thapar%20Nagar,%20Ludhiana,%20Punjab%20141008&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Google Map of Detail Dynamics Location"
+            ></iframe>
+          </a>
+          
+        </div>
+
+        <div style="display:none;" aria-hidden="true"></div> </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div class="small muted">© <span id="year"></span> Detail Dynamics — All rights reserved.</div>
+      <div class="small socials">Instagram: <a href="https://instagram.com/detail_dynamics_ldh" target="_blank" rel="noopener noreferrer" style="color:var(--accent-2);margin-left:8px">@detail_dynamics_ldh</a> • WhatsApp: <a id="phoneDisplay" href="tel:+918370000807" style="color:var(--highlight-white);margin-left:8px">+91 8370000807</a></div>
+    </div>
+  </footer>
+
+  <script>
+    /* ====== Config - keep synced with root CSS variables if you edit them there ====== */
+    const PHONE_DISPLAY = '+91 8370000807';
+    const WA_LINK = '918370000807';
+    const IG_HANDLE = 'detail_dynamics_ldh';
+
+    /* Initialize DOM values */
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('phoneDisplay').textContent = PHONE_DISPLAY;
+    document.getElementById('phoneDisplay').href = 'tel:' + PHONE_DISPLAY.replace(/ /g,'');
+
+    /* Mobile menu toggle */
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileToggle && mobileToggle.addEventListener('click', () => {
+      const open = mobileMenu.style.display !== 'none' && mobileMenu.style.display !== '';
+      mobileMenu.style.display = open ? 'none' : 'block';
+      mobileToggle.setAttribute('aria-expanded', (!open).toString());
+    });
+
+    /* Smooth scroll and active nav highlight */
+    document.querySelectorAll('.nav-link').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const target = document.getElementById(a.getAttribute('href').substring(1));
+        target && target.scrollIntoView({behavior:'smooth',block:'start'});
+        document.querySelectorAll('.nav-link').forEach(n=>n.classList.remove('active'));
+        a.classList.add('active');
+      });
+    });
+
+    /* Mobile links */
+    document.querySelectorAll('.mobile-link').forEach(a=>{
+      a.addEventListener('click',()=>{ mobileMenu.style.display='none'; mobileToggle.setAttribute('aria-expanded','false'); });
+    });
+
+    /* Fade-up on scroll (IntersectionObserver) */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('section, .card, .feature-card, .service-card, .addon-card-item').forEach(el=>{
+      el.style.opacity = 0;
+      el.style.transform = 'translateY(12px)';
+      el.style.transition = 'opacity .6s ease, transform .6s ease';
+      io.observe(el);
+    });
+
+    /* Hero parallax slight movement */
+    document.addEventListener('scroll', () => {
+      const heroDecor = document.querySelector('.hero-decor');
+      if(!heroDecor) return;
+      const sc = window.scrollY;
+      heroDecor.style.transform = translateY(${sc * -0.06}px) scale(1.02);
+    }, {passive:true});
+
+    /* Small rotating testimonial (text-only) */
+    const testimonials = [
+      '"Exceptional attention to detail — my car looks brand new!" — Raj P.',
+      '"Quick, professional, and worth every rupee." — S. Kaur',
+      '"They took care of my leather seats perfectly." — Amit T.'
+    ];
+    let tIdx = 0;
+    setInterval(()=> {
+      const el = document.getElementById('testimonial');
+      tIdx = (tIdx + 1) % testimonials.length;
+      el.style.opacity = 0;
+      setTimeout(()=>{ el.textContent = testimonials[tIdx]; el.style.opacity = 1; }, 300);
+    }, 6000);
+
+    /* Booking helpers: open WhatsApp with prefilled message 
+       -- NOTE: The original functions (buildWhatsAppMessage, openWhatsAppWith, handleFormSubmit) 
+          are no longer needed since the form was removed, but for robustness, 
+          I am keeping only the necessary link updates.
+    */
+    
+    /* Make sure static direct WhatsApp link (header/footer) includes WA_LINK */
+    const whLink = document.getElementById('whLink');
+    if(whLink){
+      whLink.href = https://wa.me/${WA_LINK}?text=Hi%20Detail%20Dynamics%20--%20I%20would%20like%20to%20book%20a%20service.;
+    }
+
+    /* Simple keyboard support: close mobile menu on Escape */
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape'){
+        mobileMenu.style.display='none';
+        mobileToggle && mobileToggle.setAttribute('aria-expanded','false');
+      }
+    });
+
+    /* Ensure nav active state on scroll (intersection) */
+    const sections = Array.from(document.querySelectorAll('main > section'));
+    window.addEventListener('scroll', () => {
+      const top = window.scrollY + 120;
+      let current = sections[0].id;
+      for(const s of sections){
+        if(s.offsetTop <= top) current = s.id;
+      }
+      document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+    }, {passive:true});
+
+    // Removed the form submission listener as the form is gone.
+    // document.getElementById('bookingForm').addEventListener('submit', handleFormSubmit);
+
+  </script>
+</body>
+</html>
